@@ -9,4 +9,4 @@
 - [GitHub Pages](https://github.com/aaxyat/LinkSquasher/wiki/Deployment#github-pages)
 - [Netlify](https://github.com/aaxyat/LinkSquasher/wiki/Deployment#netlify)
 - [Vercel](https://github.com/aaxyat/LinkSquasher/wiki/Deployment#vercel)
-- [DigitalOcean App Platform](https://github.com/aaxyat/LinkSquasher/wiki/Deployment#digitalOcean-app-platform)
+- [DigitalOcean App Platform](https://github.com/aaxyat/LinkSquasher/wiki/Deployment#digitalocean-app-platform)
